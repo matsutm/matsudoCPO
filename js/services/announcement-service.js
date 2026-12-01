@@ -174,9 +174,16 @@ export async function deleteAnnouncement(id) {
  * 送信対象（セクション・パート）の選択肢一覧を取得
  */
 export async function fetchTargetScopeOptions(scope) {
-  // ★追加:役職は固定リストから返す
-  if (scope === 'position') return window.APP_CONSTANTS?.POSITIONS || [];
-
+  // 役職
+  if (scope === 'position') {
+    const { data, error } = await window.supabaseClient
+      .from('members')
+      .select('positions')
+      .eq('active', true);
+    if (error || !data) return [];
+    return [...new Set(data.flatMap(m => m.positions || []))].filter(Boolean);
+  }
+  
   const columnName = scope === 'section' ? 'section' : 'instrument';
   const { data, error } = await window.supabaseClient
     .from('members')
