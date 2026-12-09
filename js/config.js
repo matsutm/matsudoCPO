@@ -41,6 +41,13 @@ window.APP_CONSTANTS = {
   PRIMARY_LIBRARY_LINKS: [
     { label: '📄 Dolce 最新号 (PDF)', protectedPath: '/member/pdf/dolce/dolce.pdf' },
     { label: '📋 練習予定表 (全体版)', protectedPath: '/member/pdf/schedule/schedule.pdf' },
+    { label: '📋 27年春定期関係',
+      children: [
+        { label: '練習予定表（全体版)', //protectedPath: 'member/pdf/schedule/260509schedule_202611129up.pdf'
+          url: 'https://supabase.com/dashboard/project/vafuldidcdweedjwrvwh/storage/files/buckets/attachments?preview=ec0d4f5b-a090-4d36-b195-3c787ac0371c_.pdf' },
+        { label: '眠れる森の美女セレクション', protectedPath: 'member/pdf/schedule/260509%E7%9C%A0%E3%82%8C%E3%82%8B%E6%A3%AE%E3%81%AE%E7%BE%8E%E5%A5%B3%E3%82%BB%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3.pdf' },
+      ]
+    },
     { label: '🎵 練習録音',
 	    children: [
 	      { label: '市民コンサート', url: 'https://drive.google.com/drive/folders/1kr8D0ddeT-WVKzbKHPhH9f1vzGeSuNhd' },
