@@ -40,7 +40,7 @@ window.APP_CONSTANTS = {
   // 主要資料リスト
   PRIMARY_LIBRARY_LINKS: [
     { label: '📄 Dolce 最新号 (PDF)', protectedPath: '/member/pdf/dolce/dolce.pdf' },
-    { label: '📋 練習予定表 (全体版)', protectedPath: '/member/pdf/schedule/schedule.pdf' },
+    { label: '📋 練習予定表 (全体版)', protectedPath: '/member/pdf/schedule/260509schedule_202611129up.pdf' },
     { label: '📋 27年春定期関係',
       children: [
         { label: '練習予定表（全体版)', protectedPath: 'member/pdf/schedule/260509schedule_202611129up.pdf'
